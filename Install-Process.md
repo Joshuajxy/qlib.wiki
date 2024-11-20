@@ -13,6 +13,7 @@ cd qlib
 * Install dependency packages
 ```
 # there is requirements.txt in each folder, you may need install it before run the script in the folder, such as
+sudo apt-get install build-essential
 pip install -r scripts/data_collector/yahoo/requirements.txt
 ```
 

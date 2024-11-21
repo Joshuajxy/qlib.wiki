@@ -2,6 +2,9 @@
 ```
 python3.8 -m venv py38
 source py38/bin/activate
+
+conda create -n py37 python=3.7 -y
+
 ```
 
 * Clone the source code
@@ -21,4 +24,9 @@ pip install -r scripts/data_collector/yahoo/requirements.txt
 ```
 # e means engineering mode, you can change the code and run it without building wheels 
 pip install e .
+```
+
+* Fix conda init issue
+```
+source /opt/conda/etc/profile.d/conda.sh
 ```

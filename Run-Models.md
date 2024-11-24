@@ -11,3 +11,10 @@ python run_all_model.py run --models=tra
 # remove all temp env
 rm -rf /tmp/tmp*
 ```
+
+# run selected models with sp500
+```
+python run_all_model_us.py run 3 lightgbm Alpha158 sp500
+python run_all_model_us.py run --models=[alstm,adarnn,add] Alpha158 sp500
+
+```

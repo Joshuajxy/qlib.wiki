@@ -32,3 +32,7 @@ pip install e .
 conda activate base
 
 ```
+#fix the issue KeyError: 'CONDA_PREFIX'
+```
+source ~/.bashrc
+```

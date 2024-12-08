@@ -1,10 +1,9 @@
 * Create virtual environment
+
 ```
-python3.8 -m venv py38
-source py38/bin/activate
-
-conda create -n py37 python=3.7 -y
-
+sudo apt install build-essential
+conda init
+source ~/.bashrc
 ```
 
 * Clone the source code
@@ -32,7 +31,4 @@ pip install e .
 conda activate base
 
 ```
-#fix the issue KeyError: 'CONDA_PREFIX'
-```
-source ~/.bashrc
-```
+

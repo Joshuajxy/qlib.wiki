@@ -17,4 +17,6 @@ rm -rf /tmp/tmp*
 python run_all_model_us.py run 3 lightgbm Alpha158 sp500
 python run_all_model_us.py run --models=[alstm,adarnn,add] Alpha158 sp500
 
-```
+
+# skip some models which has issues
+python run_all_model_us.py run 1 --models=[mlp] --exclude=True

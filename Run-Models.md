@@ -19,4 +19,6 @@ python run_all_model_us.py run --models=[alstm,adarnn,add] Alpha158 sp500
 
 
 # skip some models which has issues
-python run_all_model_us.py run 1 --models=[mlp] --exclude=True
+# models failed: mlp
+# models verified: adarnn, add, catboost, doubleensemble, gats, gru,
+python run_all_model_us.py run 1 --models=[adarnn, add, catboost, doubleensemble, gats, gru, mlp] --exclude=True

@@ -10,6 +10,7 @@ source ~/.bashrc
 ```
 git clone https://github.com/Joshuajxy/qlib.git
 cd qlib
+pip install e .
 ```
 
 * Install dependency packages
